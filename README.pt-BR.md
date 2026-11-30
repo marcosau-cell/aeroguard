@@ -1,5 +1,7 @@
 # AEROGUARD - Aviation Predictive Maintenance System
 
+[English](README.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md)
+
 **Sistema experimental de manutenção preditiva aeronáutica, voltado à pesquisa e à análise de dados de motores de aeronaves.**
 
 **Status:** Fase inicial de pesquisa e planejamento | Projeto pessoal de portfólio

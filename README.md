@@ -1,5 +1,7 @@
 # AEROGUARD - Aviation Predictive Maintenance System
 
+[English](README.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md)
+
 **An experimental research and software engineering project exploring data-driven aircraft engine health monitoring and predictive maintenance.**
 
 **Status:** Early-stage research and planning - Independent portfolio project
