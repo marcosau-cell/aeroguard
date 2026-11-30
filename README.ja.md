@@ -1,6 +1,6 @@
 # AEROGUARD — Aviation Predictive Maintenance System
 
-[English](README.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md)
+[English](README.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [Español](README.es.md)
 
 **航空機エンジンのデータ分析と予知保全を対象とした、実験的な研究・ソフトウェア開発プロジェクトです。**
 
