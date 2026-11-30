@@ -51,3 +51,46 @@ NASA C-MAPSS Dataset — Original README.
 - Operational cycles
 - Dataset structure
 - Data quality and validation
+
+## Research 002 — Turbofan Engine Fundamentals
+
+### Objective
+
+Understand the main components of a turbofan
+engine and their relationship with sensor data.
+
+### Findings
+
+- The fan moves air through the engine core
+  and the bypass duct.
+
+- The compressor increases air pressure
+  before combustion.
+
+- The combustion chamber releases energy
+  by burning fuel with compressed air.
+
+- The turbine extracts energy from hot gases
+  to drive the compressors and fan.
+
+- HPC degradation may affect multiple
+  engine sensor measurements.
+
+### Research Hypothesis
+
+Analyzing multiple sensor variables may help
+identify patterns associated with engine degradation.
+
+This hypothesis has not yet been tested.
+
+### Source
+
+NASA Glenn Research Center — Turbofan Engine.
+
+https://www.grc.nasa.gov/www/k-12/airplane/aturbf.html
+
+### Next Steps
+
+- Understand engine sensor measurements.
+- Identify the variables in the FD001 dataset.
+- Explore relationships between sensor readings.
